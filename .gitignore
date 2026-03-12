@@ -1,0 +1,17 @@
+# Python
+.venv/
+.virtualenv_data/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+
+# Local temp
+.tmp/
+
+# Project-specific exclusions
+docs/codex_chat/
